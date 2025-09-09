@@ -1,0 +1,13 @@
+.page-container {
+  padding: 12px 6px 40px;
+}
+.page-empty {
+  padding: 20px;
+  color: var(--muted);
+}
+.loading {
+  color: var(--muted);
+}
+h2 {
+  margin: 8px 0 16px;
+}
